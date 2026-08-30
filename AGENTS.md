@@ -1,7 +1,16 @@
 # AGENTS.md
 
-⚠️ It looks like the agent was started from a package subdirectory.
+This is the standalone `@sycghj/pi-subagents` repository.
+Run development commands from this repository root.
 
-Advise the user to launch Pi from the **repository root** (`pi-packages/`) instead.
-The root provides `.pi/settings.json`, `.pi/prompts/`, and the full skill set.
-Package-specific context for this package is available via the `package-pi-subagents` skill.
+## Validation
+
+```bash
+pnpm run check
+pnpm run lint
+pnpm run test
+pnpm run verify:public-types
+```
+
+Preserve the `@gotgenes/pi-subagents:service` global symbol key and existing lifecycle event names for cross-extension compatibility.
+Keep the in-process subagent core focused; isolation and policy belong in companion extensions.

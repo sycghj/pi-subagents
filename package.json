@@ -1,7 +1,8 @@
 {
-  "name": "@gotgenes/pi-subagents",
+  "name": "@sycghj/pi-subagents",
   "version": "19.2.1",
   "type": "module",
+  "packageManager": "pnpm@11.5.2",
   "exports": {
     ".": {
       "types": "./dist/public.d.ts",
@@ -31,12 +32,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/gotgenes/pi-packages.git",
-    "directory": "packages/pi-subagents"
+    "url": "git+https://github.com/sycghj/pi-subagents.git"
   },
-  "homepage": "https://github.com/gotgenes/pi-packages/tree/main/packages/pi-subagents#readme",
+  "homepage": "https://github.com/sycghj/pi-subagents#readme",
   "bugs": {
-    "url": "https://github.com/gotgenes/pi-packages/issues"
+    "url": "https://github.com/sycghj/pi-subagents/issues"
   },
   "keywords": [
     "pi-package",
@@ -67,26 +67,29 @@
     "verify:public-types": "bash scripts/verify-public-types.sh",
     "test": "vitest run",
     "test:watch": "vitest",
-    "lint:md": "rumdl check *.md docs/**/*.md",
+    "lint:md": "bash -lc 'rumdl check *.md docs/**/*.md'",
     "lint": "biome check . && eslint . && pnpm run lint:md"
   },
   "devDependencies": {
-    "@biomejs/biome": "catalog:",
+    "@biomejs/biome": "2.4.16",
     "@earendil-works/pi-ai": "0.80.5",
     "@earendil-works/pi-coding-agent": "0.80.5",
     "@earendil-works/pi-tui": "0.80.5",
-    "@types/node": "catalog:",
-    "rollup": "catalog:",
-    "rollup-plugin-dts": "catalog:",
-    "rumdl": "catalog:",
-    "typescript": "catalog:",
-    "vitest": "catalog:"
+    "@types/node": "22.19.19",
+    "eslint": "10.4.1",
+    "globals": "17.6.0",
+    "rollup": "4.62.2",
+    "rollup-plugin-dts": "6.4.1",
+    "rumdl": "0.2.10",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.61.0",
+    "vitest": "4.1.8"
   },
   "pi": {
     "extensions": [
       "./src/index.ts"
     ],
-    "video": "https://github.com/gotgenes/pi-subagents/raw/main/media/demo.mp4",
-    "image": "https://github.com/gotgenes/pi-subagents/raw/main/media/screenshot.png"
+    "video": "https://github.com/sycghj/pi-subagents/raw/main/media/demo.mp4",
+    "image": "https://github.com/sycghj/pi-subagents/raw/main/media/screenshot.png"
   }
 }

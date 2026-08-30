@@ -220,4 +220,4 @@ No new pin is needed.
 
 [#380]: https://github.com/gotgenes/pi-packages/issues/380
 [ADR-0003]: ../decisions/0003-publish-bundled-type-declarations.md
-[code-design]: ../../../../.pi/skills/code-design/SKILL.md
+[code-design]: https://github.com/gotgenes/pi-packages/blob/main/.pi/skills/code-design/SKILL.md
