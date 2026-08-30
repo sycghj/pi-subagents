@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [19.3.0](https://github.com/sycghj/pi-subagents/compare/v19.2.1...v19.3.0) (2026-08-30)
+
+
+### Features
+
+* checkpoint permission and subagent hardening ([740d776](https://github.com/sycghj/pi-subagents/commit/740d776588baaad44f73040a012e0923e6eb720f))
+
 ## [19.2.1](https://github.com/gotgenes/pi-packages/compare/pi-subagents-v19.2.0...pi-subagents-v19.2.1) (2026-07-28)
 
 
